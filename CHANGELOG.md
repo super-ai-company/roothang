@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-31)
+
+- Better with a screen reader: if you tap “Something is wrong here” and your phone has no mail app, the “copied” message is now read out by itself.
+
 ## 1.1.0 (2026-12-31)
 
 - First version for Android: no account, works offline, no ads.
